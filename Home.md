@@ -13,7 +13,7 @@ W1
 
 W2
 
-> 01 currency exchange
+> 01 Currency exchange
 
 > 02 Seperate digits
 
@@ -25,23 +25,42 @@ W2
 
 > 06 2 circles are overlapped, not overlapped, or one inside another.
 
-> 07 a is b's multiple
+> 07 Test if a is b's multiple
 ***
 
 W3
 
-> 01 
+> 01 Labour wage based on their sales quantity, enter -1 to end (while in != -1)
 
->
+> 02 Labour wage based on working hours, and can be used for more than once ((while in != 1)
 
->
+> 03 Enter a number and see if it's a prime number
 
->
+> 04 Seperate digits
 
->
+> 05 Test if the numbers of 3 sides can form a triangle
 
->
+> 06 Seperate digits: Encryption
 
->
+> 07 Seperate digits: Decryption
 
->
+> 08 Bring in day of the week formula, complicated
+***
+
+W4
+
+> 01 Print different styles of triangle stars
+
+> 02 Input numbers and print stars
+
+> 03 Total revenue and end: (while in != -1)
+
+> 04 Bring in π formula, precised in series of 10,000, 20,000, till 100,000. Complicated
+
+> 05 Seperate digits
+
+> 06 List all Pythagorean triangle, while c <= 500
+
+> 07 List all prime numbers < 1000
+
+> 08 Find the largest and 2nd largest number from the inputs, using array or function
