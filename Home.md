@@ -64,3 +64,5 @@ W4
 > 07 List all prime numbers < 1000
 
 > 08 Find the largest and 2nd largest number from the inputs, using array or function
+***
+
