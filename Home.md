@@ -68,20 +68,20 @@ W4
 
 W5
 
-> 01 
+> 01 Find the smallest int n that n^3 > 12,000 
 
-> 02 
+> 02 Factors of an int, separated till prime numbers
 
-> 03 
+> 03 Print pyramid, w/ number sequence
 
-> 04 
+> 04 Summation of a function
 
-> 05 
+> 05 Combinations
 
-> 06 
+> 06 Occurrence of max number
 
-> 07 
+> 07 Twin primes, two int that n, n+2 are both primes
 
-> 08
+> 08 Palindromic prime
 ***
 
