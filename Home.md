@@ -66,3 +66,21 @@ W4
 > 08 Find the largest and 2nd largest number from the inputs, using array or function
 ***
 
+W5
+
+> 01 
+
+> 02 
+
+> 03 
+
+> 04 
+
+> 05 
+
+> 06 
+
+> 07 
+
+> 08
+
