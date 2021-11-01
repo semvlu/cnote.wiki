@@ -44,7 +44,7 @@ W3
 
 > 07 Seperate digits: Decryption
 
-> 08 Bring in day of the week formula, complicated
+> 08 Bring in day of the week formula Complicated
 ***
 
 W4
