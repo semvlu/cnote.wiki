@@ -97,6 +97,7 @@ W6 All functions
 
 > 05 print an int in its reverse, seperate digits, but w/ a new method:
 
+
 int reverse(int n)
 {
     int rev = 0;
@@ -110,6 +111,7 @@ int reverse(int n)
     }
     return rev;  
 }
+
 
 > 06 newtons method to find the sqrt. Complicated
 
