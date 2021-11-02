@@ -97,20 +97,19 @@ W6 All functions
 
 > 05 print an int in its reverse, seperate digits, but w/ a new method:
 
-
-int reverse(int n)
-{
-    int rev = 0;
-    int rem;
-    
-    while (n != 0)
+    int reverse(int n)
     {
-        rem = n % 10;
-        rev = rev * 10 + rem;
-        n /= 10;
+        int rev = 0;
+        int rem;
+    
+        while (n != 0)
+        {
+            rem = n % 10;
+            rev = rev * 10 + rem;
+            n /= 10;
+        }
+        return rev;  
     }
-    return rev;  
-}
 
 
 > 06 newtons method to find the sqrt. Complicated
@@ -119,7 +118,7 @@ int reverse(int n)
 
 > 08 Mersenne prime, a num that is a prime and can be expressed in (2^p) - 1 for some int p, reduce prime num time, use: 
 
-if (sqrt(n) < i)
+    if (sqrt(n) < i)
 
 > 09 emirp, non-palindromic prime num whose reversal is also a prime, use both new method in w6/05 and w5/08 (pal(x))
 ***
