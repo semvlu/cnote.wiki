@@ -120,6 +120,6 @@ W6 All functions
 
     if (sqrt(n) < i)
 
-> 09 emirp, non-palindromic prime num whose reversal is also a prime, use both new method in w6/05 and w5/08 (pal(x))
+> 09 emirp, non-palindromic prime num whose reversal is also a prime, use both new method in w6/05 and w5/08 pal(x)
 ***
 
