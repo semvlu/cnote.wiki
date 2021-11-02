@@ -87,7 +87,7 @@ W5
 
 W6 All functions
 
-> 01 90 deg triangle
+> 01 90° triangle
 
 > 02 Roots of a quadratic equation
 
@@ -96,7 +96,6 @@ W6 All functions
 > 04 pentagonal numbers
 
 > 05 print an int in its reverse, seperate digits, but w/ a new method:
-
     int reverse(int n)
     {
         int rev = 0;
@@ -110,8 +109,6 @@ W6 All functions
         }
         return rev;  
     }
-
-
 > 06 newtons method to find the sqrt. Complicated
 
 > 07 perfect numbers, a num can be summed by its factors including 1, but not the num itself
