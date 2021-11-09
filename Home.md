@@ -134,7 +134,7 @@ W7
 
 > 05 (a Fibonacci, by for loop
 
-     (b Fibonacci, find maximum in %llu
+ (b Fibonacci, find maximum in %llu
 
 > 06 Gambling
 
