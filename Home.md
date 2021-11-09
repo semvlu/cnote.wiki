@@ -132,9 +132,7 @@ W7
 
 > 04 Least common multiple
 
-> 05 (a Fibonacci, by for loop
-
- (b Fibonacci, find maximum in %llu
+> 05 (a Fibonacci, by for loop    (b Fibonacci, find maximum in %llu
 
 > 06 Gambling
 
