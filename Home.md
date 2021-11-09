@@ -122,3 +122,21 @@ W6 All functions
 > 09 emirp, non-palindromic prime num whose reversal is also a prime, use both new method in w6/05 and w5/08 pal(x)
 ***
 
+W7
+
+> 01 Function, flip coin
+
+> 02 Guess num
+
+> 03 b^e not using pow(b, e)
+
+> 04 Least common multiple
+
+> 05    (a Fibonacci, by for loop
+        (b Fibonacci, find maximum in %llu
+
+> 06 Gambling
+
+> 07 Hanoi
+ 
+
