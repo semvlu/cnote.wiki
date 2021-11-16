@@ -137,5 +137,23 @@ W7
 > 06 Gambling
 
 > 07 Hanoi
+***
+
+W8
+
+> 01 Combination
+
+> 02 Prime num w/ recursive method
+
+> 03 Education
+
+> 04 Education w/ diff resp
+
+> 05 Education w/ ans accuracy
+
+> 06 Education w/ level selector
+
+> 07 Education w/ +-* selector, choose 4 to be random
+***
  
 
