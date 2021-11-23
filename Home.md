@@ -155,5 +155,24 @@ W8
 
 > 07 Education w/ +-* selector, choose 4 to be random
 ***
+
+W9
+
+> 01 A and B, intersection of 2 sets
+
+> 02 Find the row & column w/ most 1s 
+
+> 03 Sort 2D array
+
+> 04 Product of matrices
+
+    #include <string.h>
+        int a, d;
+        scanf("%d %d", &a, &d);
+        int g[a][d];
+        memset(g, 0, a * d * sizeof(int) ); // init array w/ var 
+
+> 05 Balls in slots, same method as 04
+
  
 
