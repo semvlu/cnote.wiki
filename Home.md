@@ -173,6 +173,15 @@ W9
         memset(g, 0, a * d * sizeof(int) ); // init array w/ var 
 
 > 05 Balls in slots, same method as 04
+***
+
+W10
+
+> 01 Roll dice & combinations
+
+> 02 Draw on a 2D array using both matrix & XY coord
+
+> 03 XO game
 
  
 
