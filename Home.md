@@ -190,6 +190,10 @@ N/A
 ***
 
 W12
+  
+    char *str[4] = {"this", "is", "a", "test"};
+    char str[11] = "this is it"; 
+    // use scanf or fgets
 
 > 01 Print a string backward, recur
 
@@ -198,6 +202,9 @@ W12
 > 03 Tokenizing telephone num
 
 > 04 Counting the num of words in a string. N/A
+
+    char a[200];
+    fgets(a, sizeof(a), stdin);
 
 > 05 Displaying a sentence with its words reversed
 
