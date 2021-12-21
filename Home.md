@@ -214,3 +214,22 @@ W12
 
 > 08 Random sentences
 ***
+
+W13
+
+> 01 Factorial. Set var. of string to be appended be:
+
+    char p[300] = "";
+    
+> 02 Complex num add
+
+> 03 Fraction to its simplest form. Extract more than 1 var inside a string:
+
+    int _1st = strtol(f, &fPtr, 10);
+    fPtr = strtok(f, "/");
+    fPtr = strtok(NULL, "/");
+    int _2nd = strtol(fPtr, &fPtr, 10);
+    
+> 04 Scientific notation calculation
+
+> 05 Find identical local networks
