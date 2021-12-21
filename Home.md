@@ -182,6 +182,30 @@ W10
 > 02 Draw on a 2D array using both matrix & XY coord
 
 > 03 XO game
+***
 
+W11
+
+N/A
+***
+
+W12
+
+> 01 Print a string backward, recur
+
+> 02 Palindrome. N/A
+
+> 03 Tokenizing telephone num
+
+> 04 Counting the num of words in a string. N/A
+
+> 05 Displaying a sentence with its words reversed
+
+> 06 Alphabetizing a list of strings
+
+> 07 Searching for substrings. N/A
+
+> 08 Random sentences
+ 
  
 
