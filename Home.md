@@ -245,3 +245,21 @@ W14
 
 > 04 The tortoise and the hare, print trace of them on the map
 ***
+
+## # W15
+# W15
+**kkkk** _mm_ `kkk`
+* lll
+* fgddfg
+1. fdfs
+2. fel
+
+> 01 Linked list
+
+> 02 Merge 2 linked lists
+
+> 03 Doubly linked list
+
+> 04 Palindrome
+
+> 05 Stack
