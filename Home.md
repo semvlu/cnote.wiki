@@ -246,13 +246,7 @@ W14
 > 04 The tortoise and the hare, print trace of them on the map
 ***
 
-## # W15
-# W15
-**kkkk** _mm_ `kkk`
-* lll
-* fgddfg
-1. fdfs
-2. fel
+W15
 
 > 01 Linked list
 
